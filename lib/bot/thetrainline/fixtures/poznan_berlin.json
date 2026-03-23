@@ -1,0 +1,981 @@
+{
+  "data": {
+    "journeySearch": {
+      "journeys": {
+        "journey-c5543b2b": {
+          "id": "journey-c5543b2b",
+          "sections": [
+            "section-2a67817e"
+          ],
+          "legs": [
+            "leg-31851c81"
+          ],
+          "departAt": "2026-04-02T03:19:00+02:00",
+          "arriveAt": "2026-04-02T06:14:00+02:00",
+          "duration": "PT2H55M"
+        },
+        "journey-197885dc": {
+          "id": "journey-197885dc",
+          "sections": [
+            "section-592df72a"
+          ],
+          "legs": [
+            "leg-6ebe6fd3",
+            "leg-eb81be2c",
+            "leg-3e4d73c0"
+          ],
+          "departAt": "2026-04-02T05:29:00+02:00",
+          "arriveAt": "2026-04-02T09:24:00+02:00",
+          "duration": "PT3H55M"
+        },
+        "journey-7b3330f6": {
+          "id": "journey-7b3330f6",
+          "sections": [
+            "section-89d0fe7a"
+          ],
+          "legs": [
+            "leg-bdfa1759"
+          ],
+          "departAt": "2026-04-02T07:27:00+02:00",
+          "arriveAt": "2026-04-02T10:17:00+02:00",
+          "duration": "PT2H50M"
+        },
+        "journey-3a6ca002": {
+          "id": "journey-3a6ca002",
+          "sections": [
+            "section-949aa2f7"
+          ],
+          "legs": [
+            "leg-0682b768"
+          ],
+          "departAt": "2026-04-02T09:27:00+02:00",
+          "arriveAt": "2026-04-02T12:17:00+02:00",
+          "duration": "PT2H50M"
+        },
+        "journey-c9539b04": {
+          "id": "journey-c9539b04",
+          "sections": [
+            "section-d78bc663"
+          ],
+          "legs": [
+            "leg-cef6eceb"
+          ],
+          "departAt": "2026-04-02T10:27:00+02:00",
+          "arriveAt": "2026-04-02T13:16:00+02:00",
+          "duration": "PT2H49M"
+        }
+      },
+      "legs": {
+        "leg-31851c81": {
+          "id": "leg-31851c81",
+          "duration": "PT2H55M",
+          "departAt": "2026-04-02T03:19:00+02:00",
+          "arriveAt": "2026-04-02T06:14:00+02:00",
+          "transportDesignation": "EC",
+          "arrivalLocation": "loc-berlin-hbf",
+          "departureLocation": "loc-poznan-gl",
+          "carrier": "carrier-other",
+          "transportMode": "mode-train"
+        },
+        "leg-6ebe6fd3": {
+          "id": "leg-6ebe6fd3",
+          "duration": "PT46M",
+          "departAt": "2026-04-02T05:29:00+02:00",
+          "arriveAt": "2026-04-02T06:15:00+02:00",
+          "transportDesignation": "IC",
+          "arrivalLocation": "loc-krzyz",
+          "departureLocation": "loc-poznan-gl",
+          "carrier": "carrier-other",
+          "transportMode": "mode-train"
+        },
+        "leg-eb81be2c": {
+          "id": "leg-eb81be2c",
+          "duration": "PT1H31M",
+          "departAt": "2026-04-02T06:21:00+02:00",
+          "arriveAt": "2026-04-02T07:52:00+02:00",
+          "transportDesignation": "R",
+          "arrivalLocation": "loc-kostrzyn",
+          "departureLocation": "loc-krzyz",
+          "carrier": "carrier-other",
+          "transportMode": "mode-train"
+        },
+        "leg-3e4d73c0": {
+          "id": "leg-3e4d73c0",
+          "duration": "PT1H19M",
+          "departAt": "2026-04-02T08:05:00+02:00",
+          "arriveAt": "2026-04-02T09:24:00+02:00",
+          "transportDesignation": "NEB",
+          "arrivalLocation": "loc-berlin-licht",
+          "departureLocation": "loc-kostrzyn",
+          "carrier": "carrier-other",
+          "transportMode": "mode-train"
+        },
+        "leg-bdfa1759": {
+          "id": "leg-bdfa1759",
+          "duration": "PT2H50M",
+          "departAt": "2026-04-02T07:27:00+02:00",
+          "arriveAt": "2026-04-02T10:17:00+02:00",
+          "transportDesignation": "EC",
+          "arrivalLocation": "loc-berlin-hbf",
+          "departureLocation": "loc-poznan-gl",
+          "carrier": "carrier-other",
+          "transportMode": "mode-train"
+        },
+        "leg-0682b768": {
+          "id": "leg-0682b768",
+          "duration": "PT2H50M",
+          "departAt": "2026-04-02T09:27:00+02:00",
+          "arriveAt": "2026-04-02T12:17:00+02:00",
+          "transportDesignation": "EC",
+          "arrivalLocation": "loc-berlin-hbf",
+          "departureLocation": "loc-poznan-gl",
+          "carrier": "carrier-other",
+          "transportMode": "mode-train"
+        },
+        "leg-cef6eceb": {
+          "id": "leg-cef6eceb",
+          "duration": "PT2H49M",
+          "departAt": "2026-04-02T10:27:00+02:00",
+          "arriveAt": "2026-04-02T13:16:00+02:00",
+          "transportDesignation": "EC",
+          "arrivalLocation": "loc-berlin-hbf",
+          "departureLocation": "loc-poznan-gl",
+          "carrier": "carrier-other",
+          "transportMode": "mode-train"
+        }
+      },
+      "sections": {
+        "section-2a67817e": {
+          "id": "section-2a67817e",
+          "alternatives": [
+            "alt-flexi-first-j1",
+            "alt-nonflexi-eco-j1",
+            "alt-semiflexi-eco-j1",
+            "alt-flexi-eco-j1"
+          ]
+        },
+        "section-592df72a": {
+          "id": "section-592df72a",
+          "alternatives": [
+            "alt-flexi-first-j2",
+            "alt-flexi-eco-j2"
+          ]
+        },
+        "section-89d0fe7a": {
+          "id": "section-89d0fe7a",
+          "alternatives": [
+            "alt-nonflexi-first-j3",
+            "alt-semiflexi-first-j3",
+            "alt-flexi-first-j3",
+            "alt-nonflexi-eco-j3",
+            "alt-semiflexi-eco-j3",
+            "alt-flexi-eco-j3"
+          ]
+        },
+        "section-949aa2f7": {
+          "id": "section-949aa2f7",
+          "alternatives": [
+            "alt-nonflexi-first-j4",
+            "alt-semiflexi-first-j4",
+            "alt-flexi-first-j4",
+            "alt-nonflexi-eco-j4",
+            "alt-semiflexi-eco-j4",
+            "alt-flexi-eco-j4"
+          ]
+        },
+        "section-d78bc663": {
+          "id": "section-d78bc663",
+          "alternatives": [
+            "alt-nonflexi-first-j5",
+            "alt-semiflexi-first-j5",
+            "alt-flexi-first-j5",
+            "alt-nonflexi-eco-j5",
+            "alt-semiflexi-eco-j5",
+            "alt-flexi-eco-j5"
+          ]
+        }
+      },
+      "fares": {
+        "fare-flexi-first-j1": {
+          "id": "fare-flexi-first-j1",
+          "fareLegs": [
+            {
+              "legId": "leg-31851c81",
+              "travelClass": {
+                "name": "First"
+              }
+            }
+          ],
+          "fareType": "ft-flexpreis"
+        },
+        "fare-nonflexi-eco-j1": {
+          "id": "fare-nonflexi-eco-j1",
+          "fareLegs": [
+            {
+              "legId": "leg-31851c81",
+              "travelClass": {
+                "name": "Standard"
+              }
+            }
+          ],
+          "fareType": "ft-super-spar"
+        },
+        "fare-semiflexi-eco-j1": {
+          "id": "fare-semiflexi-eco-j1",
+          "fareLegs": [
+            {
+              "legId": "leg-31851c81",
+              "travelClass": {
+                "name": "Standard"
+              }
+            }
+          ],
+          "fareType": "ft-sparpreis"
+        },
+        "fare-flexi-eco-j1": {
+          "id": "fare-flexi-eco-j1",
+          "fareLegs": [
+            {
+              "legId": "leg-31851c81",
+              "travelClass": {
+                "name": "Standard"
+              }
+            }
+          ],
+          "fareType": "ft-flexpreis"
+        },
+        "fare-flexi-first-j2": {
+          "id": "fare-flexi-first-j2",
+          "fareLegs": [
+            {
+              "legId": "leg-6ebe6fd3",
+              "travelClass": {
+                "name": "First"
+              }
+            },
+            {
+              "legId": "leg-eb81be2c",
+              "travelClass": {
+                "name": "First"
+              }
+            },
+            {
+              "legId": "leg-3e4d73c0",
+              "travelClass": {
+                "name": "First"
+              }
+            }
+          ],
+          "fareType": "ft-normalpreis"
+        },
+        "fare-flexi-eco-j2": {
+          "id": "fare-flexi-eco-j2",
+          "fareLegs": [
+            {
+              "legId": "leg-6ebe6fd3",
+              "travelClass": {
+                "name": "Standard"
+              }
+            },
+            {
+              "legId": "leg-eb81be2c",
+              "travelClass": {
+                "name": "Standard"
+              }
+            },
+            {
+              "legId": "leg-3e4d73c0",
+              "travelClass": {
+                "name": "Standard"
+              }
+            }
+          ],
+          "fareType": "ft-normalpreis"
+        },
+        "fare-nonflexi-first-j3": {
+          "id": "fare-nonflexi-first-j3",
+          "fareLegs": [
+            {
+              "legId": "leg-bdfa1759",
+              "travelClass": {
+                "name": "First"
+              }
+            }
+          ],
+          "fareType": "ft-super-spar"
+        },
+        "fare-semiflexi-first-j3": {
+          "id": "fare-semiflexi-first-j3",
+          "fareLegs": [
+            {
+              "legId": "leg-bdfa1759",
+              "travelClass": {
+                "name": "First"
+              }
+            }
+          ],
+          "fareType": "ft-sparpreis"
+        },
+        "fare-flexi-first-j3": {
+          "id": "fare-flexi-first-j3",
+          "fareLegs": [
+            {
+              "legId": "leg-bdfa1759",
+              "travelClass": {
+                "name": "First"
+              }
+            }
+          ],
+          "fareType": "ft-flexpreis"
+        },
+        "fare-nonflexi-eco-j3": {
+          "id": "fare-nonflexi-eco-j3",
+          "fareLegs": [
+            {
+              "legId": "leg-bdfa1759",
+              "travelClass": {
+                "name": "Standard"
+              }
+            }
+          ],
+          "fareType": "ft-super-spar"
+        },
+        "fare-semiflexi-eco-j3": {
+          "id": "fare-semiflexi-eco-j3",
+          "fareLegs": [
+            {
+              "legId": "leg-bdfa1759",
+              "travelClass": {
+                "name": "Standard"
+              }
+            }
+          ],
+          "fareType": "ft-sparpreis"
+        },
+        "fare-flexi-eco-j3": {
+          "id": "fare-flexi-eco-j3",
+          "fareLegs": [
+            {
+              "legId": "leg-bdfa1759",
+              "travelClass": {
+                "name": "Standard"
+              }
+            }
+          ],
+          "fareType": "ft-flexpreis"
+        },
+        "fare-nonflexi-first-j4": {
+          "id": "fare-nonflexi-first-j4",
+          "fareLegs": [
+            {
+              "legId": "leg-0682b768",
+              "travelClass": {
+                "name": "First"
+              }
+            }
+          ],
+          "fareType": "ft-super-spar"
+        },
+        "fare-semiflexi-first-j4": {
+          "id": "fare-semiflexi-first-j4",
+          "fareLegs": [
+            {
+              "legId": "leg-0682b768",
+              "travelClass": {
+                "name": "First"
+              }
+            }
+          ],
+          "fareType": "ft-sparpreis"
+        },
+        "fare-flexi-first-j4": {
+          "id": "fare-flexi-first-j4",
+          "fareLegs": [
+            {
+              "legId": "leg-0682b768",
+              "travelClass": {
+                "name": "First"
+              }
+            }
+          ],
+          "fareType": "ft-flexpreis"
+        },
+        "fare-nonflexi-eco-j4": {
+          "id": "fare-nonflexi-eco-j4",
+          "fareLegs": [
+            {
+              "legId": "leg-0682b768",
+              "travelClass": {
+                "name": "Standard"
+              }
+            }
+          ],
+          "fareType": "ft-super-spar"
+        },
+        "fare-semiflexi-eco-j4": {
+          "id": "fare-semiflexi-eco-j4",
+          "fareLegs": [
+            {
+              "legId": "leg-0682b768",
+              "travelClass": {
+                "name": "Standard"
+              }
+            }
+          ],
+          "fareType": "ft-sparpreis"
+        },
+        "fare-flexi-eco-j4": {
+          "id": "fare-flexi-eco-j4",
+          "fareLegs": [
+            {
+              "legId": "leg-0682b768",
+              "travelClass": {
+                "name": "Standard"
+              }
+            }
+          ],
+          "fareType": "ft-flexpreis"
+        },
+        "fare-nonflexi-first-j5": {
+          "id": "fare-nonflexi-first-j5",
+          "fareLegs": [
+            {
+              "legId": "leg-cef6eceb",
+              "travelClass": {
+                "name": "First"
+              }
+            }
+          ],
+          "fareType": "ft-super-spar"
+        },
+        "fare-semiflexi-first-j5": {
+          "id": "fare-semiflexi-first-j5",
+          "fareLegs": [
+            {
+              "legId": "leg-cef6eceb",
+              "travelClass": {
+                "name": "First"
+              }
+            }
+          ],
+          "fareType": "ft-sparpreis"
+        },
+        "fare-flexi-first-j5": {
+          "id": "fare-flexi-first-j5",
+          "fareLegs": [
+            {
+              "legId": "leg-cef6eceb",
+              "travelClass": {
+                "name": "First"
+              }
+            }
+          ],
+          "fareType": "ft-flexpreis"
+        },
+        "fare-nonflexi-eco-j5": {
+          "id": "fare-nonflexi-eco-j5",
+          "fareLegs": [
+            {
+              "legId": "leg-cef6eceb",
+              "travelClass": {
+                "name": "Standard"
+              }
+            }
+          ],
+          "fareType": "ft-super-spar"
+        },
+        "fare-semiflexi-eco-j5": {
+          "id": "fare-semiflexi-eco-j5",
+          "fareLegs": [
+            {
+              "legId": "leg-cef6eceb",
+              "travelClass": {
+                "name": "Standard"
+              }
+            }
+          ],
+          "fareType": "ft-sparpreis"
+        },
+        "fare-flexi-eco-j5": {
+          "id": "fare-flexi-eco-j5",
+          "fareLegs": [
+            {
+              "legId": "leg-cef6eceb",
+              "travelClass": {
+                "name": "Standard"
+              }
+            }
+          ],
+          "fareType": "ft-flexpreis"
+        }
+      },
+      "alternatives": {
+        "alt-flexi-first-j1": {
+          "id": "alt-flexi-first-j1",
+          "price": {
+            "amount": 144.05,
+            "currencyCode": "USD"
+          },
+          "fares": [
+            "fare-flexi-first-j1"
+          ],
+          "flexibility": {
+            "name": "flexi"
+          },
+          "vendorInformation": {
+            "name": "DB PST"
+          },
+          "comfortClassCorrelationToken": "flexi-first-abc-DB_PST"
+        },
+        "alt-nonflexi-eco-j1": {
+          "id": "alt-nonflexi-eco-j1",
+          "price": {
+            "amount": 34.14,
+            "currencyCode": "USD"
+          },
+          "fares": [
+            "fare-nonflexi-eco-j1"
+          ],
+          "flexibility": {
+            "name": "nonflexi"
+          },
+          "vendorInformation": {
+            "name": "DB PST"
+          },
+          "comfortClassCorrelationToken": "nonflexi-economy-abc-DB_PST"
+        },
+        "alt-semiflexi-eco-j1": {
+          "id": "alt-semiflexi-eco-j1",
+          "price": {
+            "amount": 39.02,
+            "currencyCode": "USD"
+          },
+          "fares": [
+            "fare-semiflexi-eco-j1"
+          ],
+          "flexibility": {
+            "name": "semiflexi"
+          },
+          "vendorInformation": {
+            "name": "DB PST"
+          },
+          "comfortClassCorrelationToken": "semiflexi-economy-abc-DB_PST"
+        },
+        "alt-flexi-eco-j1": {
+          "id": "alt-flexi-eco-j1",
+          "price": {
+            "amount": 86.11,
+            "currencyCode": "USD"
+          },
+          "fares": [
+            "fare-flexi-eco-j1"
+          ],
+          "flexibility": {
+            "name": "flexi"
+          },
+          "vendorInformation": {
+            "name": "DB PST"
+          },
+          "comfortClassCorrelationToken": "flexi-economy-abc-DB_PST"
+        },
+        "alt-flexi-first-j2": {
+          "id": "alt-flexi-first-j2",
+          "price": {
+            "amount": 126.24,
+            "currencyCode": "USD"
+          },
+          "fares": [
+            "fare-flexi-first-j2"
+          ],
+          "flexibility": {
+            "name": "flexi"
+          },
+          "vendorInformation": {
+            "name": "DB PST"
+          },
+          "comfortClassCorrelationToken": "flexi-first-def-DB_PST"
+        },
+        "alt-flexi-eco-j2": {
+          "id": "alt-flexi-eco-j2",
+          "price": {
+            "amount": 81.72,
+            "currencyCode": "USD"
+          },
+          "fares": [
+            "fare-flexi-eco-j2"
+          ],
+          "flexibility": {
+            "name": "flexi"
+          },
+          "vendorInformation": {
+            "name": "DB PST"
+          },
+          "comfortClassCorrelationToken": "flexi-economy-def-DB_PST"
+        },
+        "alt-nonflexi-first-j3": {
+          "id": "alt-nonflexi-first-j3",
+          "price": {
+            "amount": 48.78,
+            "currencyCode": "USD"
+          },
+          "fares": [
+            "fare-nonflexi-first-j3"
+          ],
+          "flexibility": {
+            "name": "nonflexi"
+          },
+          "vendorInformation": {
+            "name": "DB PST"
+          },
+          "comfortClassCorrelationToken": "nonflexi-first-ghi-DB_PST"
+        },
+        "alt-semiflexi-first-j3": {
+          "id": "alt-semiflexi-first-j3",
+          "price": {
+            "amount": 54.88,
+            "currencyCode": "USD"
+          },
+          "fares": [
+            "fare-semiflexi-first-j3"
+          ],
+          "flexibility": {
+            "name": "semiflexi"
+          },
+          "vendorInformation": {
+            "name": "DB PST"
+          },
+          "comfortClassCorrelationToken": "semiflexi-first-ghi-DB_PST"
+        },
+        "alt-flexi-first-j3": {
+          "id": "alt-flexi-first-j3",
+          "price": {
+            "amount": 144.05,
+            "currencyCode": "USD"
+          },
+          "fares": [
+            "fare-flexi-first-j3"
+          ],
+          "flexibility": {
+            "name": "flexi"
+          },
+          "vendorInformation": {
+            "name": "DB PST"
+          },
+          "comfortClassCorrelationToken": "flexi-first-ghi-DB_PST"
+        },
+        "alt-nonflexi-eco-j3": {
+          "id": "alt-nonflexi-eco-j3",
+          "price": {
+            "amount": 36.58,
+            "currencyCode": "USD"
+          },
+          "fares": [
+            "fare-nonflexi-eco-j3"
+          ],
+          "flexibility": {
+            "name": "nonflexi"
+          },
+          "vendorInformation": {
+            "name": "DB PST"
+          },
+          "comfortClassCorrelationToken": "nonflexi-economy-ghi-DB_PST"
+        },
+        "alt-semiflexi-eco-j3": {
+          "id": "alt-semiflexi-eco-j3",
+          "price": {
+            "amount": 41.46,
+            "currencyCode": "USD"
+          },
+          "fares": [
+            "fare-semiflexi-eco-j3"
+          ],
+          "flexibility": {
+            "name": "semiflexi"
+          },
+          "vendorInformation": {
+            "name": "DB PST"
+          },
+          "comfortClassCorrelationToken": "semiflexi-economy-ghi-DB_PST"
+        },
+        "alt-flexi-eco-j3": {
+          "id": "alt-flexi-eco-j3",
+          "price": {
+            "amount": 86.11,
+            "currencyCode": "USD"
+          },
+          "fares": [
+            "fare-flexi-eco-j3"
+          ],
+          "flexibility": {
+            "name": "flexi"
+          },
+          "vendorInformation": {
+            "name": "DB PST"
+          },
+          "comfortClassCorrelationToken": "flexi-economy-ghi-DB_PST"
+        },
+        "alt-nonflexi-first-j4": {
+          "id": "alt-nonflexi-first-j4",
+          "price": {
+            "amount": 53.66,
+            "currencyCode": "USD"
+          },
+          "fares": [
+            "fare-nonflexi-first-j4"
+          ],
+          "flexibility": {
+            "name": "nonflexi"
+          },
+          "vendorInformation": {
+            "name": "DB PST"
+          },
+          "comfortClassCorrelationToken": "nonflexi-first-jkl-DB_PST"
+        },
+        "alt-semiflexi-first-j4": {
+          "id": "alt-semiflexi-first-j4",
+          "price": {
+            "amount": 59.75,
+            "currencyCode": "USD"
+          },
+          "fares": [
+            "fare-semiflexi-first-j4"
+          ],
+          "flexibility": {
+            "name": "semiflexi"
+          },
+          "vendorInformation": {
+            "name": "DB PST"
+          },
+          "comfortClassCorrelationToken": "semiflexi-first-jkl-DB_PST"
+        },
+        "alt-flexi-first-j4": {
+          "id": "alt-flexi-first-j4",
+          "price": {
+            "amount": 144.05,
+            "currencyCode": "USD"
+          },
+          "fares": [
+            "fare-flexi-first-j4"
+          ],
+          "flexibility": {
+            "name": "flexi"
+          },
+          "vendorInformation": {
+            "name": "DB PST"
+          },
+          "comfortClassCorrelationToken": "flexi-first-jkl-DB_PST"
+        },
+        "alt-nonflexi-eco-j4": {
+          "id": "alt-nonflexi-eco-j4",
+          "price": {
+            "amount": 42.68,
+            "currencyCode": "USD"
+          },
+          "fares": [
+            "fare-nonflexi-eco-j4"
+          ],
+          "flexibility": {
+            "name": "nonflexi"
+          },
+          "vendorInformation": {
+            "name": "DB PST"
+          },
+          "comfortClassCorrelationToken": "nonflexi-economy-jkl-DB_PST"
+        },
+        "alt-semiflexi-eco-j4": {
+          "id": "alt-semiflexi-eco-j4",
+          "price": {
+            "amount": 47.56,
+            "currencyCode": "USD"
+          },
+          "fares": [
+            "fare-semiflexi-eco-j4"
+          ],
+          "flexibility": {
+            "name": "semiflexi"
+          },
+          "vendorInformation": {
+            "name": "DB PST"
+          },
+          "comfortClassCorrelationToken": "semiflexi-economy-jkl-DB_PST"
+        },
+        "alt-flexi-eco-j4": {
+          "id": "alt-flexi-eco-j4",
+          "price": {
+            "amount": 86.11,
+            "currencyCode": "USD"
+          },
+          "fares": [
+            "fare-flexi-eco-j4"
+          ],
+          "flexibility": {
+            "name": "flexi"
+          },
+          "vendorInformation": {
+            "name": "DB PST"
+          },
+          "comfortClassCorrelationToken": "flexi-economy-jkl-DB_PST"
+        },
+        "alt-nonflexi-first-j5": {
+          "id": "alt-nonflexi-first-j5",
+          "price": {
+            "amount": 53.66,
+            "currencyCode": "USD"
+          },
+          "fares": [
+            "fare-nonflexi-first-j5"
+          ],
+          "flexibility": {
+            "name": "nonflexi"
+          },
+          "vendorInformation": {
+            "name": "DB PST"
+          },
+          "comfortClassCorrelationToken": "nonflexi-first-mno-DB_PST"
+        },
+        "alt-semiflexi-first-j5": {
+          "id": "alt-semiflexi-first-j5",
+          "price": {
+            "amount": 59.75,
+            "currencyCode": "USD"
+          },
+          "fares": [
+            "fare-semiflexi-first-j5"
+          ],
+          "flexibility": {
+            "name": "semiflexi"
+          },
+          "vendorInformation": {
+            "name": "DB PST"
+          },
+          "comfortClassCorrelationToken": "semiflexi-first-mno-DB_PST"
+        },
+        "alt-flexi-first-j5": {
+          "id": "alt-flexi-first-j5",
+          "price": {
+            "amount": 144.05,
+            "currencyCode": "USD"
+          },
+          "fares": [
+            "fare-flexi-first-j5"
+          ],
+          "flexibility": {
+            "name": "flexi"
+          },
+          "vendorInformation": {
+            "name": "DB PST"
+          },
+          "comfortClassCorrelationToken": "flexi-first-mno-DB_PST"
+        },
+        "alt-nonflexi-eco-j5": {
+          "id": "alt-nonflexi-eco-j5",
+          "price": {
+            "amount": 42.68,
+            "currencyCode": "USD"
+          },
+          "fares": [
+            "fare-nonflexi-eco-j5"
+          ],
+          "flexibility": {
+            "name": "nonflexi"
+          },
+          "vendorInformation": {
+            "name": "DB PST"
+          },
+          "comfortClassCorrelationToken": "nonflexi-economy-mno-DB_PST"
+        },
+        "alt-semiflexi-eco-j5": {
+          "id": "alt-semiflexi-eco-j5",
+          "price": {
+            "amount": 47.56,
+            "currencyCode": "USD"
+          },
+          "fares": [
+            "fare-semiflexi-eco-j5"
+          ],
+          "flexibility": {
+            "name": "semiflexi"
+          },
+          "vendorInformation": {
+            "name": "DB PST"
+          },
+          "comfortClassCorrelationToken": "semiflexi-economy-mno-DB_PST"
+        },
+        "alt-flexi-eco-j5": {
+          "id": "alt-flexi-eco-j5",
+          "price": {
+            "amount": 86.11,
+            "currencyCode": "USD"
+          },
+          "fares": [
+            "fare-flexi-eco-j5"
+          ],
+          "flexibility": {
+            "name": "flexi"
+          },
+          "vendorInformation": {
+            "name": "DB PST"
+          },
+          "comfortClassCorrelationToken": "flexi-economy-mno-DB_PST"
+        }
+      }
+    },
+    "locations": {
+      "loc-berlin-hbf": {
+        "id": "loc-berlin-hbf",
+        "name": "Berlin Hbf"
+      },
+      "loc-poznan-gl": {
+        "id": "loc-poznan-gl",
+        "name": "Poznan Gl"
+      },
+      "loc-krzyz": {
+        "id": "loc-krzyz",
+        "name": "Krzyż"
+      },
+      "loc-kostrzyn": {
+        "id": "loc-kostrzyn",
+        "name": "Kostrzyn"
+      },
+      "loc-berlin-licht": {
+        "id": "loc-berlin-licht",
+        "name": "Berlin-Lichtenberg"
+      }
+    },
+    "carriers": {
+      "carrier-other": {
+        "id": "carrier-other",
+        "name": "Other"
+      }
+    },
+    "transportModes": {
+      "mode-train": {
+        "id": "mode-train",
+        "name": "Train",
+        "mode": "train"
+      }
+    },
+    "fareTypes": {
+      "ft-flexpreis": {
+        "id": "ft-flexpreis",
+        "name": "Flexpreis Europa",
+        "conditionsSummary": "You can cancel your ticket free of charge up to and including 01.04.2026. After that, cancellation is available for a fee of EUR 30,00."
+      },
+      "ft-super-spar": {
+        "id": "ft-super-spar",
+        "name": "Super Sparpreis Europa",
+        "conditionsSummary": "Your ticket cannot be cancelled."
+      },
+      "ft-sparpreis": {
+        "id": "ft-sparpreis",
+        "name": "Sparpreis Europa",
+        "conditionsSummary": "You can cancel your ticket up to and including 01.04.2026 for a fee of EUR 10,00. You will receive a voucher for the remaining amount. No cancellation thereafter."
+      },
+      "ft-normalpreis": {
+        "id": "ft-normalpreis",
+        "name": "Normalpreis Europa",
+        "conditionsSummary": "Use any local train. You can cancel your ticket free of charge up to and including 01.04.2026. After that, cancellation is available for a fee of EUR 19,00."
+      }
+    }
+  }
+}
